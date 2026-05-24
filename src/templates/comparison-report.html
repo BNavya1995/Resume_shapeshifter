@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Resume comparison report</title>
+    <style>
+      * { box-sizing: border-box; }
+      body {
+        font-family: "Segoe UI", Helvetica, Arial, sans-serif;
+        font-size: 10pt;
+        line-height: 1.4;
+        color: #111;
+        margin: 0;
+        padding: 0;
+      }
+      h1 { font-size: 14pt; margin: 0 0 0.5rem; }
+      h2 {
+        font-size: 10pt;
+        text-transform: uppercase;
+        letter-spacing: 0.04em;
+        margin: 1rem 0 0.4rem;
+        color: #333;
+      }
+      .scores {
+        background: #f5f5f5;
+        padding: 0.5rem 0.75rem;
+        border-radius: 4px;
+        margin-bottom: 0.75rem;
+      }
+      .scores .explanation { margin: 0.35rem 0 0; font-size: 9.5pt; }
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        font-size: 9.5pt;
+        margin: 0.5rem 0;
+      }
+      th, td {
+        border: 1px solid #ccc;
+        padding: 0.35rem 0.45rem;
+        vertical-align: top;
+        text-align: left;
+      }
+      th { background: #eee; font-weight: 600; }
+      tr.changed td.tailored {
+        background: #fff8e6;
+        border-left: 3px solid #e6a800;
+      }
+      tr.job-header td {
+        background: #f0f0f0;
+        border: none;
+        padding-top: 0.6rem;
+      }
+      tr { break-inside: avoid; page-break-inside: avoid; }
+      .jd-summary ul { margin: 0.25rem 0 0 1rem; padding: 0; }
+      .disclaimer {
+        margin-top: 1.25rem;
+        padding-top: 0.75rem;
+        border-top: 1px solid #ccc;
+        font-size: 8.5pt;
+        color: #444;
+      }
+      @media print {
+        tr.changed td.tailored {
+          background: #f5f5f5 !important;
+          border-left: 3px solid #333 !important;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    {{HEADER}}
+    {{SCORES}}
+    {{JD_SUMMARY}}
+    <section>
+      <h2>Original vs tailored bullets</h2>
+      {{BULLET_ROWS}}
+    </section>
+    {{GAPS}}
+    {{DISCLAIMER}}
+  </body>
+</html>

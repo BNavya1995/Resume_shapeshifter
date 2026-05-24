@@ -1,0 +1,30 @@
+{
+  "contact": {
+    "name": "Alex Chen",
+    "email": "alex.chen@example.com",
+    "location": "Seattle, WA"
+  },
+  "summary": "Software engineer with experience building web APIs and React frontends.",
+  "skills": ["TypeScript", "React", "Node.js", "PostgreSQL"],
+  "experience": [
+    {
+      "company": "Acme Corp",
+      "title": "Software Engineer",
+      "startDate": "2022-01",
+      "endDate": "Present",
+      "bullets": [
+        "Built REST APIs serving 50k daily active users using Node.js and PostgreSQL.",
+        "Improved page load time by 30% through React code splitting and caching."
+      ]
+    }
+  ],
+  "projects": [],
+  "education": [
+    {
+      "institution": "State University",
+      "degree": "B.S. Computer Science",
+      "endDate": "2021"
+    }
+  ],
+  "certifications": []
+}

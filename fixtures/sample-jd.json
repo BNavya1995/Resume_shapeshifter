@@ -1,0 +1,15 @@
+{
+  "jobTitle": "Full Stack Engineer",
+  "company": "Example Co",
+  "requiredSkills": ["TypeScript", "React", "Node.js"],
+  "preferredSkills": ["PostgreSQL", "AWS"],
+  "responsibilities": [
+    "Design and implement scalable web applications",
+    "Collaborate with product and design teams"
+  ],
+  "qualifications": ["2+ years of professional software development experience"],
+  "tools": ["Git", "Docker"],
+  "keywords": ["full stack", "API", "frontend"],
+  "seniorityLevel": "mid",
+  "domainSignals": ["B2B SaaS"]
+}

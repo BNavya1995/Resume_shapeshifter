@@ -1,0 +1,116 @@
+{
+  "id": "550e8400-e29b-41d4-a716-446655440001",
+  "createdAt": "2026-05-20T12:00:00.000Z",
+  "status": "tailored",
+  "resumeSource": {
+    "contact": {
+      "name": "Alex Chen",
+      "email": "alex.chen@example.com",
+      "location": "Seattle, WA"
+    },
+    "summary": "Software engineer with experience building web APIs and React frontends.",
+    "skills": ["TypeScript", "React", "Node.js", "PostgreSQL"],
+    "experience": [
+      {
+        "company": "Acme Corp",
+        "title": "Software Engineer",
+        "startDate": "2022-01",
+        "endDate": "Present",
+        "bullets": [
+          "Built REST APIs serving 50k daily active users using Node.js and PostgreSQL.",
+          "Improved page load time by 30% through React code splitting and caching."
+        ]
+      }
+    ],
+    "projects": [],
+    "education": [
+      {
+        "institution": "State University",
+        "degree": "B.S. Computer Science",
+        "endDate": "2021"
+      }
+    ],
+    "certifications": []
+  },
+  "jdSource": {
+    "jobTitle": "Full Stack Engineer",
+    "company": "Example Co",
+    "requiredSkills": ["TypeScript", "React", "Node.js"],
+    "preferredSkills": ["PostgreSQL", "AWS"],
+    "responsibilities": [
+      "Design and implement scalable web applications",
+      "Collaborate with product and design teams"
+    ],
+    "qualifications": ["2+ years of professional software development experience"],
+    "tools": ["Git", "Docker"],
+    "keywords": ["full stack", "API", "frontend"],
+    "seniorityLevel": "mid",
+    "domainSignals": ["B2B SaaS"]
+  },
+  "matchBefore": {
+    "overallScore": 62,
+    "skillCoverageScore": 75,
+    "responsibilityAlignmentScore": 55,
+    "keywordScore": 58,
+    "seniorityScore": 65,
+    "criticalMissingRequirements": ["AWS", "Docker"],
+    "explanation": "Strong overlap on TypeScript, React, and Node.js. AWS and container tooling are not evidenced on the resume."
+  },
+  "matchAfter": {
+    "overallScore": 78,
+    "skillCoverageScore": 82,
+    "responsibilityAlignmentScore": 72,
+    "keywordScore": 75,
+    "seniorityScore": 68,
+    "criticalMissingRequirements": ["AWS"],
+    "explanation": "Bullet rewrites surface full-stack and API language from the JD. AWS remains a gap unless you have that experience."
+  },
+  "gaps": {
+    "gaps": [
+      {
+        "name": "AWS",
+        "importance": "high",
+        "jdEvidence": "Preferred: PostgreSQL, AWS",
+        "resumeEvidence": "",
+        "suggestedAction": "Add to skills or a project bullet only if you have used AWS.",
+        "canSafelyAdd": false
+      },
+      {
+        "name": "Docker",
+        "importance": "medium",
+        "jdEvidence": "Tools: Git, Docker",
+        "resumeEvidence": "",
+        "suggestedAction": "Mention in skills if familiar; otherwise prepare to discuss in interview.",
+        "canSafelyAdd": false
+      }
+    ]
+  },
+  "tailored": {
+    "tailoredSummary": "Full-stack software engineer experienced in TypeScript, React, and Node.js, delivering scalable APIs and performant web applications.",
+    "tailoredSkills": ["TypeScript", "React", "Node.js", "PostgreSQL", "REST APIs", "Git"],
+    "tailoredExperience": [
+      {
+        "company": "Acme Corp",
+        "title": "Software Engineer",
+        "bullets": [
+          {
+            "original": "Built REST APIs serving 50k daily active users using Node.js and PostgreSQL.",
+            "tailored": "Designed and implemented scalable REST APIs with Node.js and PostgreSQL, supporting 50k daily active users across the full stack.",
+            "changeReason": "Aligns with JD emphasis on scalable web applications and full-stack delivery.",
+            "keywordsAddressed": ["full stack", "API", "Node.js"],
+            "confidence": "high",
+            "riskFlag": ""
+          },
+          {
+            "original": "Improved page load time by 30% through React code splitting and caching.",
+            "tailored": "Improved frontend performance by 30% via React code splitting and caching, collaborating on user-facing features with product and design stakeholders.",
+            "changeReason": "Adds collaboration signal from JD responsibilities without inventing new metrics.",
+            "keywordsAddressed": ["React", "frontend"],
+            "confidence": "medium",
+            "riskFlag": ""
+          }
+        ]
+      }
+    ]
+  }
+}
